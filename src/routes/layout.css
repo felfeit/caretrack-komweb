@@ -1,1 +1,53 @@
 @import 'tailwindcss';
+
+@theme {
+	--font-display: 'Geist', ui-sans-serif, system-ui, -apple-system, sans-serif;
+	--font-sans: 'Work Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+	/* 60% Neutral Light Surfaces */
+	--color-canvas: #f4f6fa;
+	--color-surface: #ffffff;
+	--color-surface-hover: #f1f5f9;
+
+	/* 30% Structural Contrast */
+	--color-obsidian: #0b0e14;
+	--color-charcoal: #0f172a;
+	--color-slate-body: #475569;
+	--color-slate-muted: #64748b;
+	--color-border-hairline: #e6eaf2;
+	--color-border-subtle: #e2e8f0;
+
+	/* 10% UPJ Brand Accents */
+	--color-upj-blue: #0082c5;
+	--color-upj-blue-dark: #006ba3;
+	--color-upj-blue-soft: #ebf7fd;
+
+	--color-upj-green: #008854;
+	--color-upj-green-dark: #006e44;
+	--color-upj-green-soft: #eaf7f1;
+
+	--color-upj-red: #ee3239;
+	--color-upj-red-dark: #c81e25;
+	--color-upj-red-soft: #fef0f1;
+}
+
+@layer base {
+	html {
+		scroll-behavior: smooth;
+		-webkit-font-smoothing: antialiased;
+	}
+
+	body {
+		background-color: var(--color-canvas);
+		color: var(--color-charcoal);
+		font-family: var(--font-sans);
+		overflow-x: clip;
+	}
+
+	h1,
+	h2,
+	h3,
+	h4 {
+		font-family: var(--font-display);
+	}
+}

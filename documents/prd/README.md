@@ -4,8 +4,8 @@ This folder contains feature-level Product Requirements Documents for CARETRACK.
 
 ## Feature List
 
-| ID     | Feature                                    | Status | Document                                                       | Related TRD                                                                  |
-| ------ | ------------------------------------------ | ------ | -------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| PRD-01 | Report Submission and Photo Upload         | draft  | [`01-report-submission.md`](01-report-submission.md)           | [`../trd/01-report-submission.md`](../trd/01-report-submission.md)           |
-| PRD-02 | Realtime Report Tracking and Status Update | draft  | [`02-report-tracking-status.md`](02-report-tracking-status.md) | [`../trd/02-report-tracking-status.md`](../trd/02-report-tracking-status.md) |
-| PRD-03 | Authentication and Role-Based Access       | draft  | [`03-auth-and-roles.md`](03-auth-and-roles.md)                 | [`../trd/03-auth-and-roles.md`](../trd/03-auth-and-roles.md)                 |
+| ID     | Feature                                    | Status                 | Document                                                                                               | Related TRD                                                                                                          |
+| ------ | ------------------------------------------ | ---------------------- | ------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------- |
+| PRD-01 | Report Submission and Photo Upload         | built on `development` | [`01-report-submission-and-photo-upload.md`](01-report-submission-and-photo-upload.md)                 | [`../trd/01-report-submission-and-photo-upload.md`](../trd/01-report-submission-and-photo-upload.md)                 |
+| PRD-02 | Realtime Report Tracking and Status Update | built on `development` | [`02-realtime-report-tracking-and-status-update.md`](02-realtime-report-tracking-and-status-update.md) | [`../trd/02-realtime-report-tracking-and-status-update.md`](../trd/02-realtime-report-tracking-and-status-update.md) |
+| PRD-03 | Authentication and Role-Based Access       | built on `development` | [`03-authentication-and-role-based-access.md`](03-authentication-and-role-based-access.md)             | [`../trd/03-authentication-and-role-based-access.md`](../trd/03-authentication-and-role-based-access.md)             |
