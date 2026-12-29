@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+	<defs>
+		<linearGradient id="ct-fav-green" x1="16" y1="8" x2="46" y2="17" gradientUnits="userSpaceOnUse">
+			<stop offset="0%" stop-color="#009245" />
+			<stop offset="100%" stop-color="#007E7A" />
+		</linearGradient>
+		<linearGradient id="ct-fav-blue" x1="9" y1="19" x2="39" y2="29" gradientUnits="userSpaceOnUse">
+			<stop offset="0%" stop-color="#008FD5" />
+			<stop offset="100%" stop-color="#2E64A8" />
+		</linearGradient>
+		<linearGradient id="ct-fav-red" x1="2" y1="31" x2="32" y2="40" gradientUnits="userSpaceOnUse">
+			<stop offset="0%" stop-color="#7B4B7A" />
+			<stop offset="45%" stop-color="#C83E53" />
+			<stop offset="100%" stop-color="#EE3239" />
+		</linearGradient>
+	</defs>
+	<rect x="16" y="8" width="30" height="9" rx="4.5" fill="url(#ct-fav-green)" />
+	<rect x="9" y="19.5" width="30" height="9" rx="4.5" fill="url(#ct-fav-blue)" />
+	<rect x="2" y="31" width="30" height="9" rx="4.5" fill="url(#ct-fav-red)" />
+</svg>
